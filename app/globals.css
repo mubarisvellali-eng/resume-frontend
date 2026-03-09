@@ -27,11 +27,11 @@ body {
 }
 
 .input-style:focus {
-  box-shadow: 0 0 0 2px #6366f1;
+  box-shadow: 0 0 0 2px #10b981;
 }
 
 .button-style {
-  background-color: #4f46e5;
+  background-color: #059669;
   color: white;
   padding: 0.5rem 1rem;
   border-radius: 0.5rem;
@@ -41,5 +41,5 @@ body {
 }
 
 .button-style:hover {
-  background-color: #4338ca;
+  background-color: #047857;
 }

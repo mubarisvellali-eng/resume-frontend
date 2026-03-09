@@ -63,7 +63,7 @@ const EducationPage = (): React.JSX.Element => {
       <Sidebar />
 
       <div className="flex-1 p-10">
-        <h1 className="text-3xl font-bold text-indigo-700 mb-6">
+        <h1 className="text-3xl font-bold text-emerald-700 mb-6">
           Education
         </h1>
 
@@ -104,7 +104,7 @@ const EducationPage = (): React.JSX.Element => {
 
           <button
             onClick={addEducation}
-            className="mt-6 bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition"
+            className="mt-6 bg-emerald-600 text-white px-6 py-2 rounded-lg hover:bg-emerald-700 transition"
           >
             Add Education
           </button>
@@ -115,11 +115,11 @@ const EducationPage = (): React.JSX.Element => {
           {educationList.map((edu) => (
             <div
               key={edu.id}
-              className="bg-white p-6 rounded-xl shadow-md border-l-4 border-indigo-600"
+              className="bg-white p-6 rounded-xl shadow-md border-l-4 border-emerald-600"
             >
               <div className="flex justify-between">
                 <div>
-                  <h3 className="text-xl font-semibold text-indigo-700">
+                  <h3 className="text-xl font-semibold text-emerald-700">
                     {edu.degree}
                   </h3>
                   <p className="text-gray-600">{edu.institution}</p>

@@ -60,7 +60,7 @@ const ExperiencePage = (): React.JSX.Element => {
       <Sidebar />
 
       <div className="flex-1 p-10">
-        <h1 className="text-3xl font-bold text-indigo-700 mb-6">
+        <h1 className="text-3xl font-bold text-emerald-700 mb-6">
           Experience
         </h1>
 
@@ -97,7 +97,7 @@ const ExperiencePage = (): React.JSX.Element => {
 
           <button
             onClick={addExperience}
-            className="mt-6 bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition"
+            className="mt-6 bg-emerald-600 text-white px-6 py-2 rounded-lg hover:bg-emerald-700 transition"
           >
             Add Experience
           </button>
@@ -108,11 +108,11 @@ const ExperiencePage = (): React.JSX.Element => {
           {experienceList.map((exp) => (
             <div
               key={exp.id}
-              className="bg-white p-6 rounded-xl shadow-md border-l-4 border-purple-600"
+              className="bg-white p-6 rounded-xl shadow-md border-l-4 border-emerald-600"
             >
               <div className="flex justify-between">
                 <div>
-                  <h3 className="text-xl font-semibold text-purple-700">
+                  <h3 className="text-xl font-semibold text-emerald-700">
                     {exp.role}
                   </h3>
                   <p className="text-gray-600">

@@ -6,11 +6,11 @@ import { useRouter } from "next/navigation";
 export default function HRProfile() {
     const router = useRouter();
     const [formData, setFormData] = useState({
-        companyName: "Acme Corp",
-        industry: "Technology",
-        employeeCount: "50-200",
-        website: "https://acme.example.com",
-        description: "Leading the future of cloud computing.",
+        companyName: "",
+        industry: "",
+        employeeCount: "",
+        website: "",
+        description: "",
     });
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {

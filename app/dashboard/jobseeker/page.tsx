@@ -6,27 +6,27 @@ export default function JobSeekerDashboard() {
     return (
         <div className="flex min-h-screen bg-gray-50">
             {/* Sidebar */}
-            <aside className="w-64 bg-indigo-900 text-white flex flex-col hidden md:flex">
-                <div className="p-6 border-b border-indigo-800">
+            <aside className="w-64 bg-emerald-900 text-white flex flex-col hidden md:flex">
+                <div className="p-6 border-b border-emerald-800">
                     <h2 className="text-2xl font-bold tracking-tight">TalentBridge</h2>
-                    <p className="text-indigo-300 text-sm mt-1">Candidate Portal</p>
+                    <p className="text-emerald-300 text-sm mt-1">Candidate Portal</p>
                 </div>
                 <nav className="flex-1 p-4 space-y-2">
-                    <Link href="/dashboard/jobseeker" className="block px-4 py-3 rounded-lg bg-indigo-800 text-white font-medium">
+                    <Link href="/dashboard/jobseeker" className="block px-4 py-3 rounded-lg bg-emerald-800 text-white font-medium">
                         Overview
                     </Link>
-                    <Link href="/dashboard/jobseeker/profile" className="block px-4 py-3 rounded-lg text-indigo-200 hover:bg-indigo-800 hover:text-white transition-colors">
+                    <Link href="/dashboard/jobseeker/profile" className="block px-4 py-3 rounded-lg text-emerald-200 hover:bg-emerald-800 hover:text-white transition-colors">
                         My Profile
                     </Link>
-                    <Link href="/dashboard/jobseeker/jobs" className="block px-4 py-3 rounded-lg text-indigo-200 hover:bg-indigo-800 hover:text-white transition-colors">
+                    <Link href="/dashboard/jobseeker/jobs" className="block px-4 py-3 rounded-lg text-emerald-200 hover:bg-emerald-800 hover:text-white transition-colors">
                         Find Jobs
                     </Link>
-                    <Link href="/dashboard/jobseeker/applications" className="block px-4 py-3 rounded-lg text-indigo-200 hover:bg-indigo-800 hover:text-white transition-colors">
+                    <Link href="/dashboard/jobseeker/applications" className="block px-4 py-3 rounded-lg text-emerald-200 hover:bg-emerald-800 hover:text-white transition-colors">
                         Applications
                     </Link>
                 </nav>
-                <div className="p-4 border-t border-indigo-800">
-                    <Link href="/login" className="block w-full text-center px-4 py-2 bg-indigo-800 hover:bg-indigo-700 rounded-lg text-sm transition-colors">
+                <div className="p-4 border-t border-emerald-800">
+                    <Link href="/login" className="block w-full text-center px-4 py-2 bg-emerald-800 hover:bg-emerald-700 rounded-lg text-sm transition-colors">
                         Sign Out
                     </Link>
                 </div>
@@ -40,18 +40,18 @@ export default function JobSeekerDashboard() {
                         <p className="text-gray-500 mt-1">Find your next opportunity and track your applications.</p>
                     </div>
                     <div className="flex items-center gap-4">
-                        <Link href="/dashboard/jobseeker/profile" className="w-10 h-10 rounded-full bg-indigo-100 border-2 border-indigo-200 overflow-hidden text-center leading-9 text-indigo-600 font-bold">
+                        <Link href="/dashboard/jobseeker/profile" className="w-10 h-10 rounded-full bg-emerald-100 border-2 border-emerald-200 overflow-hidden text-center leading-9 text-emerald-600 font-bold">
                             JS
                         </Link>
                     </div>
                 </header>
 
                 {/* Action Banner */}
-                <div className="bg-linear-to-r from-indigo-600 to-purple-700 rounded-2xl p-8 mb-8 text-white shadow-lg flex justify-between items-center">
+                <div className="bg-linear-to-r from-emerald-600 to-teal-700 rounded-2xl p-8 mb-8 text-white shadow-lg flex justify-between items-center">
                     <div>
                         <h2 className="text-2xl font-bold mb-2">Complete Your Profile</h2>
-                        <p className="text-indigo-100 max-w-lg mb-4">You are 60% done. Stand out to recruiters by adding your employment history and skills.</p>
-                        <Link href="/dashboard/jobseeker/profile" className="inline-block px-6 py-2.5 bg-white text-indigo-700 font-bold rounded-lg shadow hover:bg-indigo-50 transition-colors">
+                        <p className="text-emerald-100 max-w-lg mb-4">You are 60% done. Stand out to recruiters by adding your employment history and skills.</p>
+                        <Link href="/dashboard/jobseeker/profile" className="inline-block px-6 py-2.5 bg-white text-emerald-700 font-bold rounded-lg shadow hover:bg-emerald-50 transition-colors">
                             Update Profile
                         </Link>
                     </div>
@@ -62,7 +62,7 @@ export default function JobSeekerDashboard() {
                     <div className="lg:col-span-2 space-y-6">
                         <div className="flex justify-between items-center">
                             <h3 className="text-xl font-bold text-gray-900">Recommended Jobs</h3>
-                            <Link href="/dashboard/jobseeker/jobs" className="text-indigo-600 font-medium text-sm hover:underline">See matches</Link>
+                            <Link href="/dashboard/jobseeker/jobs" className="text-emerald-600 font-medium text-sm hover:underline">See matches</Link>
                         </div>
 
                         <div className="space-y-4">
@@ -79,14 +79,14 @@ export default function JobSeekerDashboard() {
                                 </div>
                                 <div className="flex gap-2">
                                     <button className="px-4 py-2 border border-gray-200 text-gray-600 hover:bg-gray-50 rounded-lg font-medium text-sm transition-colors">Save</button>
-                                    <button className="px-4 py-2 bg-indigo-600 text-white hover:bg-indigo-700 rounded-lg font-medium text-sm transition-colors shadow">Apply</button>
+                                    <button className="px-4 py-2 bg-emerald-600 text-white hover:bg-emerald-700 rounded-lg font-medium text-sm transition-colors shadow">Apply</button>
                                 </div>
                             </div>
 
                             {/* Job Card */}
                             <div className="bg-white p-6 rounded-2xl flex flex-col sm:flex-row gap-4 justify-between items-start sm:items-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                                 <div className="flex gap-4 items-center">
-                                    <div className="w-14 h-14 bg-purple-50 rounded-lg flex items-center justify-center text-purple-600 font-bold text-xl">
+                                    <div className="w-14 h-14 bg-teal-50 rounded-lg flex items-center justify-center text-teal-600 font-bold text-xl">
                                         G
                                     </div>
                                     <div>

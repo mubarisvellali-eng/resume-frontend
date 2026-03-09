@@ -17,7 +17,7 @@ const Resume = (): React.JSX.Element => {
       <Sidebar />
 
       <div className="flex-1 p-10">
-        <h1 className="text-3xl font-bold text-indigo-700 mb-6">
+        <h1 className="text-3xl font-bold text-emerald-700 mb-6">
           Upload Resume
         </h1>
 
@@ -26,7 +26,7 @@ const Resume = (): React.JSX.Element => {
 
           {file && <p className="mb-4 text-green-600">{file.name}</p>}
 
-          <button className="bg-indigo-600 text-white px-6 py-2 rounded">
+          <button className="bg-emerald-600 text-white px-6 py-2 rounded">
             Upload
           </button>
         </div>

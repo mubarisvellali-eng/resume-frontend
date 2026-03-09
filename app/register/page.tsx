@@ -60,46 +60,46 @@ export default function RegisterPage() {
                     <div className="grid grid-cols-2 gap-4">
                         <div>
                             <label className="block text-sm font-medium text-gray-700 mb-1">First Name</label>
-                            <input required type="text" value={firstName} onChange={(e) => setFirstName(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all" placeholder="John" />
+                            <input required type="text" value={firstName} onChange={(e) => setFirstName(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition-all" placeholder="John" />
                         </div>
                         <div>
                             <label className="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
-                            <input required type="text" value={lastName} onChange={(e) => setLastName(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all" placeholder="Doe" />
+                            <input required type="text" value={lastName} onChange={(e) => setLastName(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition-all" placeholder="Doe" />
                         </div>
                     </div>
 
                     <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
-                        <input required type="email" value={email} onChange={(e) => setEmail(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all" placeholder="john@example.com" />
+                        <input required type="email" value={email} onChange={(e) => setEmail(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition-all" placeholder="john@example.com" />
                     </div>
 
                     <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">Password</label>
-                        <input required type="password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all" placeholder="••••••••" />
+                        <input required type="password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition-all" placeholder="••••••••" />
                     </div>
 
                     <div>
                         <label className="block text-sm font-medium text-gray-700 mb-3">I am a...</label>
                         <div className="flex gap-4">
-                            <label className={`flex-1 flex items-center justify-center p-4 rounded-xl border-2 cursor-pointer transition-all ${role === 'jobseeker' ? 'border-indigo-600 bg-indigo-50/50' : 'border-gray-200 hover:border-indigo-300'}`}>
+                            <label className={`flex-1 flex items-center justify-center p-4 rounded-xl border-2 cursor-pointer transition-all ${role === 'jobseeker' ? 'border-emerald-600 bg-emerald-50/50' : 'border-gray-200 hover:border-emerald-300'}`}>
                                 <input type="radio" value="jobseeker" checked={role === 'jobseeker'} onChange={() => setRole('jobseeker')} className="sr-only" />
-                                <span className={`font-medium ${role === 'jobseeker' ? 'text-indigo-700' : 'text-gray-600'}`}>Job Seeker</span>
+                                <span className={`font-medium ${role === 'jobseeker' ? 'text-emerald-700' : 'text-gray-600'}`}>Job Seeker</span>
                             </label>
-                            <label className={`flex-1 flex items-center justify-center p-4 rounded-xl border-2 cursor-pointer transition-all ${role === 'hr' ? 'border-indigo-600 bg-indigo-50/50' : 'border-gray-200 hover:border-indigo-300'}`}>
+                            <label className={`flex-1 flex items-center justify-center p-4 rounded-xl border-2 cursor-pointer transition-all ${role === 'hr' ? 'border-emerald-600 bg-emerald-50/50' : 'border-gray-200 hover:border-emerald-300'}`}>
                                 <input type="radio" value="hr" checked={role === 'hr'} onChange={() => setRole('hr')} className="sr-only" />
-                                <span className={`font-medium ${role === 'hr' ? 'text-indigo-700' : 'text-gray-600'}`}>HR Professional</span>
+                                <span className={`font-medium ${role === 'hr' ? 'text-emerald-700' : 'text-gray-600'}`}>HR Professional</span>
                             </label>
                         </div>
                     </div>
 
-                    <button type="submit" className="w-full py-4 bg-linear-to-r from-indigo-600 to-purple-600 text-white font-bold rounded-xl shadow-lg hover:shadow-indigo-500/30 hover:-translate-y-0.5 transition-all outline-none focus:ring-4 focus:ring-indigo-200">
+                    <button type="submit" className="w-full py-4 bg-linear-to-r from-emerald-600 to-teal-600 text-white font-bold rounded-xl shadow-lg hover:shadow-emerald-500/30 hover:-translate-y-0.5 transition-all outline-none focus:ring-4 focus:ring-emerald-200">
                         Create Account
                     </button>
                 </form>
 
                 <p className="mt-8 text-center text-sm text-gray-600">
                     Already have an account?{" "}
-                    <Link href="/login" className="text-indigo-600 font-semibold hover:underline">
+                    <Link href="/login" className="text-emerald-600 font-semibold hover:underline">
                         Log in instead
                     </Link>
                 </p>

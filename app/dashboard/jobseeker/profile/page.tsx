@@ -6,13 +6,13 @@ import { useRouter } from "next/navigation";
 export default function JobSeekerProfile() {
     const router = useRouter();
     const [formData, setFormData] = useState({
-        firstName: "John",
-        lastName: "Doe",
-        email: "john@example.com",
-        phone: "+1 (555) 123-4567",
-        headline: "Frontend React Developer",
-        experience: "5 years building scalable web applications.",
-        portfolioUrl: "https://johndoe.dev"
+        firstName: "",
+        lastName: "",
+        email: "",
+        phone: "",
+        headline: "",
+        experience: "",
+        portfolioUrl: ""
     });
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
